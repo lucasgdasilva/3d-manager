@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Huninn", sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI';
+}
+
+:root {
+    --base-primary: #027e1d;
+    --base-secondary: #024c17;
+    --white: #f1f1f1;
+    --black: #010101;
+    --gray: #a7a7a7;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+header {
+    background-color: var(--base-primary);
+    color: var(--white);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--white);
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    display: flex;
+    gap: 0.7rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: clamp(0.8rem, 1.7vw, 1.2rem);
+}
+
+.navbar-item {
+    color: var(--white);
+    font-size: clamp(1rem, 1vw, 1.2rem);
+    text-decoration: none;
+    transition: 0.3s ease;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+}
+
+.navbar-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px);
+    background-color: var(--white);
+}
+
+.initial-screen {
+    text-align: center;
+}
+
+.initial-screen h1 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    color: var(--black);
+    margin-bottom: 1rem;
+}
+
+.initial-screen p {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: var(--black);
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.dashboard-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: var(--white);
+    color: var(--black);
+    padding: 1.3rem;
+    gap: 1.5rem;
+    width: 200px;
+    border: 1px solid var(--gray);
+    margin-top: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    justify-content: center;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header svg {
+    width: 30px;
+    height: 30px;
+    fill: var(--black);
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.card-info h2 {
+    font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+    font-weight: bold;
+    color: var(--black);
+}
+
+.button-add {
+    background-color: var(--base-primary);
+    font-size: clamp(0.8rem, 1vw, 1rem);
+    color: var(--white);
+    border: 1px solid var(--base-primary);
+    padding: 0.6rem 0.8rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.button-add:hover {
+    background-color: var(--white);
+    color: var(--base-primary);
+    border: 1px solid var(--base-primary);
+    transition: 0.3s ease;
+}
+
+.button-expand {
+    background-color: transparent;
+    font-size: clamp(1rem, 1vw, 1.2rem);
+    font-weight: bold;
+    color: var(--base-primary);
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.button-expand:hover {
+    color: var(--base-secondary);
+    text-decoration: underline;
+    transition: 0.3s ease;
+}
